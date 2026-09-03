@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Koomen Customs Home Improvement — quality custom construction and home improvement in Zeeland, Michigan.">
+  <title>Koomen Customs Home Improvement | Zeeland, MI</title>
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#top">
+      <img src="assets/logo.png" alt="Koomen Customs Home Improvement logo">
+      <span>KOOMEN CUSTOMS<small>HOME IMPROVEMENT</small></span>
+    </a>
+    <nav>
+      <a href="#work">Our Work</a>
+      <a href="#about">About Rick</a>
+      <a href="#quote">Get a Quote</a>
+    </nav>
+    <a class="phone" href="tel:+16165665399">616-566-5399</a>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="wrap hero-content">
+      <p class="eyebrow">ZEELAND • WEST MICHIGAN</p>
+      <h1>Custom work.<br><em>Built right.</em></h1>
+      <p class="lead">Koomen Customs Home Improvement brings craftsmanship, care and a personal touch to decks, exterior projects, remodels and custom home improvements.</p>
+      <div class="actions">
+        <a class="btn primary" href="#quote">Request a Quote</a>
+        <a class="btn ghost" href="tel:+16165665399">Call Rick</a>
+      </div>
+      <div class="trust-row">
+        <span>✓ Owner operated</span>
+        <span>✓ Local Zeeland contractor</span>
+        <span>✓ Custom workmanship</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="intro">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow blue">KOOMEN CUSTOMS</p>
+        <h2>Make your home work<br>better for you.</h2>
+      </div>
+      <p>Whether you're upgrading an outdoor living space or tackling a larger home-improvement project, Koomen Customs focuses on clear communication, quality construction and a finished result you can be proud of.</p>
+    </div>
+  </section>
+
+  <section id="work" class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow blue">RECENT WORK</p>
+          <h2>Built for real life.</h2>
+        </div>
+        <p>One project at a time. One customer at a time.</p>
+      </div>
+      <div class="gallery">
+        <figure class="card large">
+          <img src="assets/deck-finished.jpg" alt="Completed elevated deck with stairs and black railing">
+          <figcaption><strong>Custom Deck &amp; Stairs</strong><span>Outdoor living upgrade</span></figcaption>
+        </figure>
+        <figure class="card">
+          <img src="assets/deck-build.jpg" alt="Deck construction in progress at a home">
+          <figcaption><strong>Project in Progress</strong><span>Careful construction from the ground up</span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="dark">
+    <div class="wrap about">
+      <div class="badge">KC</div>
+      <div>
+        <p class="eyebrow">OWNER OPERATED</p>
+        <h2>Meet Rick Koomen.</h2>
+        <p>Koomen Customs Home Improvement is owned and operated by Rick Koomen. The goal is simple: deliver dependable craftsmanship while making the process easy for the homeowner.</p>
+        <div class="contact-mini">
+          <a href="tel:+16165665399">616-566-5399</a>
+          <a href="mailto:koomenford@aol.com">koomenford@aol.com</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="services">
+    <div class="wrap">
+      <p class="eyebrow blue">WHAT WE DO</p>
+      <h2>Home improvement with a custom touch.</h2>
+      <div class="service-grid">
+        <article><span>01</span><h3>Decks &amp; Outdoor Living</h3><p>New decks, stairs, railings and outdoor spaces designed around your home.</p></article>
+        <article><span>02</span><h3>Exterior Improvements</h3><p>Projects that refresh, repair or improve the outside of your home.</p></article>
+        <article><span>03</span><h3>Custom Home Projects</h3><p>Practical improvements and custom construction tailored to your needs.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="quote" class="quote-section">
+    <div class="wrap quote-grid">
+      <div>
+        <p class="eyebrow">LET'S TALK</p>
+        <h2>Tell Rick what<br>you have in mind.</h2>
+        <p>Use the quick form and your email app will open with the project details ready to send. You can also call directly.</p>
+        <a class="direct" href="mailto:koomenford@aol.com">koomenford@aol.com →</a>
+      </div>
+      <form id="quoteForm">
+        <label>Your name<input name="name" required placeholder="John Smith"></label>
+        <label>Phone<input name="phone" type="tel" placeholder="(616) 555-1234"></label>
+        <label>What can we help with?<textarea name="project" required rows="5" placeholder="Tell us about your project..."></textarea></label>
+        <button class="btn primary" type="submit">Email Rick for a Quote</button>
+        <small>No account or app required. Your normal email program will open.</small>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-grid">
+    <div><img src="assets/logo.png" alt="" class="footer-logo"><p>Koomen Customs Home Improvement</p></div>
+    <div><strong>Contact</strong><a href="tel:+16165665399">616-566-5399</a><a href="mailto:koomenford@aol.com">koomenford@aol.com</a></div>
+    <div><strong>Location</strong><span>9731 Stanton St.<br>Zeeland, MI 49464</span></div>
+  </div>
+  <div class="wrap copyright">© <span id="year"></span> Koomen Customs Home Improvement. All rights reserved.</div>
+</footer>
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+document.getElementById("quoteForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  const data = new FormData(this);
+  const subject = encodeURIComponent("Quote Request — Koomen Customs Home Improvement");
+  const body = encodeURIComponent(
+    "Hello Rick,\n\nI'd like to request a quote.\n\n" +
+    "Name: " + data.get("name") + "\n" +
+    "Phone: " + (data.get("phone") || "Not provided") + "\n\n" +
+    "Project details:\n" + data.get("project") + "\n\nThank you!"
+  );
+  window.location.href = "mailto:koomenford@aol.com?subject=" + subject + "&body=" + body;
+});
+</script>
+</body>
+</html>
